@@ -153,7 +153,7 @@
   <header><div class="wrap nav">
     <a class="mark" href="/"><span class="sq"></span>ifesserra-lab</a>
     <a class="lnk" href="#projetos">projetos</a>
-    <a class="lnk" href="/src/">painel</a>
+    <a class="lnk" href="/extensoes/">painel</a>
     <a class="lnk" href="/pesquisa-stem.html">pesquisa stem</a>
     <a class="lnk" href="https://github.com/ifesserra-lab" target="_blank" rel="noopener">github ↗</a>
   </div></header>
@@ -187,11 +187,11 @@
     <section>
       <div class="shead"><p class="eyebrow">Em produção</p><span class="note">rodando hoje</span></div>
       <div class="idx">
-        <a href="/src/">
+        <a href="/extensoes/">
           <span class="n">01</span>
           <div><h3>Painel de Extensão — SRC</h3>
             <p>O acervo da extensão do Campus Serra, navegável: ações, atividades, extensionistas, temas, investimento e o índice FORPROEX. Gerado por ETL em Python + Astro.</p></div>
-          <span class="go">ifesserra-lab.github.io/src ↗</span>
+          <span class="go">ifesserra-lab.github.io/extensoes ↗</span>
         </a>
         <a href="/portal_edital/">
           <span class="n">02</span>
@@ -244,7 +244,7 @@
     <span>IFES — Campus Serra</span>
     <a href="https://serra.ifes.edu.br/" target="_blank" rel="noopener">serra.ifes.edu.br ↗</a>
     <a href="https://github.com/ifesserra-lab" target="_blank" rel="noopener">github.com/ifesserra-lab ↗</a>
-    <a href="/src/">painel de extensão</a>
+    <a href="/extensoes/">painel de extensão</a>
     <span style="margin-left:auto">lista gerada da API pública do GitHub</span>
   </div></footer>
 
@@ -310,14 +310,14 @@
     // extensão — painel SRC
     (async () => {
       try{
-        const ix = await pega('/src/api/index.json');
+        const ix = await pega('/extensoes/api/index.json');
         põe('m-acoes', ix.acoes);
         põe('m-ext', ix.extensionistas);
         if(Number.isFinite(ix.alunos_unicos)){
           põe('m-pub', ix.alunos_unicos);
         }else{
           // índice antigo, sem os totais de alcance: cai no agregado (~8 KB gzip)
-          põe('m-pub', (await pega('/src/api/painel.json'))?.indicadores?.alunos_unicos);
+          põe('m-pub', (await pega('/extensoes/api/painel.json'))?.indicadores?.alunos_unicos);
         }
       }catch(e){ /* silencioso: o HTML já tem números válidos */ }
     })();

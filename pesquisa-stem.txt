@@ -179,7 +179,7 @@ Amostra de projetos ativos vinculados a grupos STEM:
 
 ### Alcance da extensão e ensino — Portal SRC (dados abertos)
 
-O portal SRC do campus (ifesserra-lab.github.io/src) consolida as **201 iniciativas de extensão e ensino** com público atendido, participações e status de atividade (referência 2026): **7.938 pessoas atendidas**, **10.245 participações** e **2.307 integrantes de equipe**, com taxa de certificação de 84,7%.
+O portal SRC do campus (ifesserra-lab.github.io/extensoes) consolida as **201 iniciativas de extensão e ensino** com público atendido, participações e status de atividade (referência 2026): **7.938 pessoas atendidas**, **10.245 participações** e **2.307 integrantes de equipe**, com taxa de certificação de 84,7%.
 
 Nichos temáticos STEM concentram o maior alcance:
 
