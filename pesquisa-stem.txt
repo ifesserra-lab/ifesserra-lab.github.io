@@ -5,7 +5,7 @@
 - Campus: Serra (registro único em `campuses_canonical`: id 6 — todos os dados referem-se exclusivamente ao campus Serra)
 - Dados extraídos em: 24/08/2026
 - Portal Horizon atualizado em: 18/05/2026 (36 datasets, licença CC BY 4.0)
-- Fontes: Portal Horizon de Dados Abertos (ifesserra-lab.github.io/horizon_dashboard), relatório "Pesquisa na Formação — IFES Serra 2020.1–2025.2" (preliminar), base de ações de extensão e ensino do campus (201 ações, 2013–2026), portais FAPES e FACTO
+- Fontes: Portal Horizon de Dados Abertos (ifesserra-lab.github.io/horizon), relatório "Pesquisa na Formação — IFES Serra 2020.1–2025.2" (preliminar), base de ações de extensão e ensino do campus (201 ações, 2013–2026), portais FAPES e FACTO
 
 > Trecho do edital: "[A] dimensão da pesquisa vinculada às áreas STEM deverá ser preenchida pelo campus proponente, considerando: I – linhas de pesquisa direta ou transversalmente relacionadas às áreas STEM; II – mestres e doutores envolvidos com pesquisas nas áreas STEM; III – participação em programas e/ou redes de pesquisa relacionadas às áreas STEM; e IV – projetos relacionados às áreas STEM e extensão com financiamentos vigentes."
 
